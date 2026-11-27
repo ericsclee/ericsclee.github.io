@@ -8,6 +8,8 @@ This page is a place for me to collect and centralize resources which I think ar
 
 The list is mainly for my own reference, lest I fumble through countless files and endless browsing history in the future.
 
+I have an AI-powered <a href="https://ericsclee.github.io/podcast" target="_blank">podcast</a> that provides roughly 10-minute summaries of academic papers, so that I can listen to them while driving.
+
 __Math Writing/LaTeX__
 - D. Bertsekas's _Ten Simple Rules for Mathematical Writing_ (<a href="https://www.robots.ox.ac.uk/~PHST/Style/Ten_Rules.pdf" target="_blank">link</a>)
 - T. Oetiker et al's _The Not So Short Introduction to LaTeX_ (<a href="https://tobi.oetiker.ch/lshort/lshort.pdf" target="_blank">link</a>)
@@ -24,4 +26,4 @@ __General PhD Advice__
 - A. L. Zhang's _Grad School Advice_ (<a href="https://anthonyleezhang.github.io/gradschooladvice.html" target="_blank">link</a>)
   - More geared toward _prospective_ or _aspiring_ PhD students. Anthony has his own list of "Useful Links" that could be extremely valuable to such people.
 
-Last update: April 1st, 2024
+Last update: Nov 27, 2026
